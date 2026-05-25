@@ -1,0 +1,6 @@
+{
+  "name": "Alnasr Solar ERP",
+  "description": "نظام شركة النصر سولار لإدارة الحسابات والمخازن والمبيعات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
